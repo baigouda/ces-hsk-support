@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naučte se Čínsky Snadno — Učte se čínsky s pixelovým mazlíčkem</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a0a; color: #e0e0e0; line-height: 1.7; }
+        .hero { text-align: center; padding: 80px 20px 60px; background: linear-gradient(180deg, #1a1200 0%, #0a0a0a 100%); }
+        .hero h1 { font-size: 2.5em; color: #fff; margin-bottom: 12px; }
+        .hero .subtitle { font-size: 1.2em; color: #ff9800; margin-bottom: 24px; }
+        .hero .desc { font-size: 1em; color: #999; max-width: 500px; margin: 0 auto 32px; }
+        .container { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+        .features { padding: 60px 20px; }
+        .feature-grid { display: grid; grid-template-columns: 1fr; gap: 20px; max-width: 720px; margin: 0 auto; }
+        @media (min-width: 600px) { .feature-grid { grid-template-columns: 1fr 1fr; } }
+        .feature { background: #1a1a1a; border-radius: 16px; padding: 24px; border: 1px solid #333; }
+        .feature .icon { font-size: 2em; margin-bottom: 12px; }
+        .feature h3 { color: #fff; font-size: 1.1em; margin-bottom: 8px; }
+        .feature p { color: #999; font-size: 0.95em; }
+        .section-title { text-align: center; font-size: 1.6em; color: #fff; margin-bottom: 32px; }
+        .levels { padding: 60px 20px; background: #111; }
+        .level-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 720px; margin: 0 auto; }
+        @media (min-width: 600px) { .level-grid { grid-template-columns: 1fr 1fr 1fr 1fr; } }
+        .level-card { background: #1a1a1a; border-radius: 12px; padding: 20px; text-align: center; border: 1px solid #333; }
+        .level-card .num { font-size: 1.8em; font-weight: bold; color: #ff9800; }
+        .level-card .label { color: #bbb; font-size: 0.9em; margin-top: 4px; }
+        .cta { text-align: center; padding: 60px 20px; }
+        .cta-button { display: inline-block; background: linear-gradient(135deg, #ff9800, #ffb74d); color: #000; font-size: 1.1em; font-weight: bold; padding: 16px 40px; border-radius: 14px; text-decoration: none; }
+        .cta-button:hover { opacity: 0.9; }
+        .footer { text-align: center; padding: 40px 20px; border-top: 1px solid #222; }
+        .footer a { color: #ff9800; text-decoration: none; margin: 0 12px; font-size: 0.95em; }
+        .footer a:hover { text-decoration: underline; }
+        .footer .copy { color: #666; font-size: 0.85em; margin-top: 16px; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Naučte se Čínsky Snadno</h1>
+        <p class="subtitle">Učte se čínsky s pixelovým mazlíčkem</p>
+        <p class="desc">Aplikace s kartičkami čínštiny kombinovaná s virtuálním mazlíčkem. Přejeďte doleva pro nakrmení slovem, krmte mazlíčka přes 12 fází a sbírejte odznaky na cestě za učením čínštiny.</p>
+    </div>
+
+    <div class="features">
+        <h2 class="section-title">Hlavní funkce</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <div class="icon">&#x1F4DA;</div>
+                <h3>3 583 slov</h3>
+                <p>Od začátečníka po pokročilého, pokrytí všech úrovní s výslovností, tóny a příklady.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#x1F43E;</div>
+                <h3>Pixelový žrout slov</h3>
+                <p>68 druhů mazlíčků s 20 barvami. Přejeďte doleva pro nakrmení slovem, sledujte evoluci mazlíčka přes 12 fází.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#x1F95A;</div>
+                <h3>Systém líhnutí vajec</h3>
+                <p>Nakrmte dostatek slov pro snesení vejce. Zapněte Maratón pro líhnutí. Každé vylíhnutí vyvine mazlíčka a odemkne nový odznak.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#x1F3C5;</div>
+                <h3>12 sběratelských odznáků</h3>
+                <p>Každý odznak představuje klan s vlastním příběhem. Nasbírejte všech 12 a vykujte nejvyšší odznak Vesmíru.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#x1F4F1;</div>
+                <h3>Widget domovské obrazovky</h3>
+                <p>Naučená slova se zobrazují na widgetu celý den. Podpora domovské obrazovky, zamykací obrazovky a Dynamic Island.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">&#x26A1;</div>
+                <h3>Režim Maratón</h3>
+                <p>Zapněte pro opakování slov 24/7 na widgetu a zároveň urychlení líhnutí vajec a evoluce mazlíčka.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="levels">
+        <h2 class="section-title">Úrovně slovní zásoby</h2>
+        <div class="level-grid">
+            <div class="level-card">
+                <div class="num">500</div>
+                <div class="label">Začátečník</div>
+            </div>
+            <div class="level-card">
+                <div class="num">598</div>
+                <div class="label">Základní</div>
+            </div>
+            <div class="level-card">
+                <div class="num">842</div>
+                <div class="label">Středně pokročilý</div>
+            </div>
+            <div class="level-card">
+                <div class="num">1 643</div>
+                <div class="label">Pokročilý</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta">
+        <h2 class="section-title">Připraveni začít cestu za učením čínštiny?</h2>
+        <p style="color: #999; margin-bottom: 24px;">Stáhněte zdarma na App Store. Zcela zdarma k používání, bez reklam.</p>
+    </div>
+
+    <div class="footer">
+        <a href="privacy.html">Zásady ochrany osobních údajů</a>
+        <a href="support.html">Podpora</a>
+        <a href="mailto:chinesewordsapp@outlook.com">Kontakt</a>
+        <p class="copy">&copy; 2026 Naučte se Čínsky Snadno. Všechna práva vyhrazena.</p>
+    </div>
+</body>
+</html>
